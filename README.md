@@ -4,4 +4,4 @@ Previously at League, Definity, Wouessi, and Blue Marble Academy.
 
 I’m building AI agents for data workflows at WaySights. I also play professional cricket.
 
-[LinkedIn](https://www.linkedin.com/in/sagar-patel-535086292/)
+[Website](https://sagarpatel-eight.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sagar-patel-535086292/)
