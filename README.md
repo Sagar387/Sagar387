@@ -1,12 +1,9 @@
-<h1 align="center">Sagar Patel</h1>
-<p align="center"><strong>Data Engineering · Applied AI</strong><br>
-Computer Science Co-op at Ontario Tech University</p>
-<p align="center"><a href="https://www.linkedin.com/in/sagar-patel-535086292/">LinkedIn</a></p>
+<img src="./assets/profile-cover.svg" width="100%" alt="Sagar Patel — Ontario Tech University student focused on data engineering and applied AI">
 
-## Selected work
+I’m a computer science co-op student at Ontario Tech. I work on data pipelines and AI applications, and I play competitive cricket. I’ve even used Spark to dig into [IPL ball-by-ball data](https://github.com/Sagar387/IPL_data_analytics), including which bowlers give away the fewest runs in the powerplay.
 
-- **[Pulse Stream](https://github.com/Sagar387/Gcp_data_eng_telemetry)** — Simulated athletes stream heart rate, speed, and GPS data through Kafka. Spark validates the readings before they reach BigQuery. [Architecture diagram](https://github.com/Sagar387/Gcp_data_eng_telemetry/blob/main/Screenshots/Pulse_Stream_Arc.drawio.png)
-- **[IPL Data Analytics](https://github.com/Sagar387/IPL_data_analytics)** — I used PySpark and Databricks to ask cricket questions at ball-by-ball scale, like which bowlers are most economical in the powerplay.
-- **[RottED](https://github.com/tanish1409/rottED)** — A team hackathon project that turns lecture PDFs into short videos. I contributed to the frontend.
+### A closer look at [Pulse Stream](https://github.com/Sagar387/Gcp_data_eng_telemetry)
 
-Away from my laptop, I play competitive cricket.
+I built Pulse Stream to follow simulated race data from the sensor to the dashboard. The simulator deliberately sends duplicate events, missing readings, and impossible heart rates. A scheduled Spark job deduplicates the data and sets invalid readings aside for inspection.
+
+[See the architecture](https://github.com/Sagar387/Gcp_data_eng_telemetry/blob/main/Screenshots/Pulse_Stream_Arc.drawio.png) · [See the dashboard](https://github.com/Sagar387/Gcp_data_eng_telemetry/blob/main/Screenshots/Looker_Charts.png) · [Connect on LinkedIn](https://www.linkedin.com/in/sagar-patel-535086292/)
