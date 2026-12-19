@@ -1,9 +1,7 @@
-<img src="./assets/profile-cover.svg" width="100%" alt="Sagar Patel — Ontario Tech University student focused on data/AI">
+<img src="./assets/profile-cover.svg" width="100%" alt="Sagar Patel · Ontario Tech University · Data / AI">
 
-> AI Software Engineer at **WaySights** · Computer Science at **Ontario Tech University**
+Previously at League, Definity, Wouessi, and Blue Marble Academy.
 
-I build AI agents that take repetitive work off people’s plates. Outside of tech, I play professional cricket.
-
-Previously at Wouessi, Blue Marble Academy, Definity, and League.
+I’m building AI agents for data workflows at WaySights. I also play professional cricket.
 
 [LinkedIn](https://www.linkedin.com/in/sagar-patel-535086292/)
