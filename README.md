@@ -1,4 +1,4 @@
-<img src="./assets/profile-cover.svg" width="100%" alt="Sagar Patel — Ontario Tech University student focused on data engineering and applied AI">
+<img src="./assets/profile-cover.svg" width="100%" alt="Sagar Patel — Ontario Tech University student focused on data/AI">
 
 > AI Software Engineer at **WaySights** · Computer Science at **Ontario Tech University**
 
