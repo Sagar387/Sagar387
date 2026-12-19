@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title">
+  <title id="title">Sagar Patel — Data engineering and applied AI</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#333a32" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="290" rx="18" fill="#141813"/>
+  <path d="M27 28h906v234H27z" fill="none" stroke="#363d33"/>
+  <path d="M585 28h348v234H585z" fill="url(#grid)"/>
+  <path d="M585 28v234" stroke="#363d33"/>
+  <g fill="none" stroke="#a6b98d" stroke-width="1.6">
+    <path d="M660 93h204v104H660zM690 83v124M834 83v124M714 93v104M810 93v104"/>
+    <path d="M624 147h46l15-13 18 29 25-48 21 62 16-30h40l22-19 17 19h47" stroke="#e2f4ac" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#e2f4ac">
+    <circle cx="624" cy="147" r="4"/>
+    <circle cx="891" cy="147" r="4"/>
+  </g>
+  <text x="58" y="109" fill="#e2f4ac" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="2">ONTARIO TECH UNIVERSITY</text>
+  <text x="55" y="179" fill="#f3f4ed" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="-2">Sagar Patel</text>
+  <text x="58" y="218" fill="#c8cec1" font-family="Arial, Helvetica, sans-serif" font-size="24">Data engineering &amp; applied AI</text>
+</svg>
